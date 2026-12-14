@@ -1,4 +1,4 @@
-Sitemap: https://cyang.pro/sitemap.xml
+Sitemap: https://www.cyang.pro/sitemap.xml
 
 User-agent: *
 Disallow:
